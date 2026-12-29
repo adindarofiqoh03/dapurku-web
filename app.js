@@ -903,7 +903,7 @@ const FOTO_BAWAAN = {
   // IKAN
   ikangoreng: "images/ikan goreng jeruk.jpg",
   ikan: "images/ikan kuah kuning.jpg",
-  ikansuwir: "images/ikan Suwir Pedas.jpg",
+  ikansuwir: "images/ikan suwir pedas.jpg",
   supikan: "images/sup ikan bening.jpg",
 
   // SAYUR
