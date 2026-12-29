@@ -616,8 +616,15 @@ img {
   }
 
   nav button span {
-    font-size: 25px;
-  }
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+nav button {
+  font-size: 12px;
+  min-height: 68px;
+  padding: 5px 0;
+}
 
   nav button {
     font-size: 11px;
