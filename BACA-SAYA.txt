@@ -1,0 +1,26 @@
+DAPURKU
+
+Cara membuka
+1. Ekstrak zip ini.
+2. Di VS Code: File > Open Folder > pilih folder "dapurku".
+3. Klik dua kali index.html untuk membukanya di browser.
+   Setelah mengedit, simpan (Ctrl+S) lalu muat ulang browser (F5).
+
+Isi file
+- index.html : kerangka halaman
+- style.css  : warna dan tampilan (warna utama ada di bagian :root paling atas)
+- app.js     : semua fungsi tombol dan tulisan di layar
+
+Mengubah tulisan
+Di app.js, tekan Ctrl+F, cari tulisan yang ingin diganti, ubah, lalu simpan.
+Jangan ubah bagian data-a="..." atau id="..." karena tombol bergantung padanya.
+
+Resep
+Resep yang kamu isi tersimpan di browser, bukan di dalam file.
+Pakai "Salin cadangan isi" dan "Muat cadangan" di menu Profile untuk memindahkannya.
+
+Mengisi resep contoh
+Buka contoh-resep.txt, salin semua isinya, tempel di menu Profile, lalu klik "Muat cadangan".
+
+Mengubah pilihan bahan per waktu makan
+Di app.js, cari "const WAKTU".
