@@ -562,34 +562,52 @@ select.field {
 .judul-section {
   color: #1e5175;
 }
+
 /* =================================
    RESPONSIVE DESIGN DAPURKU
 ================================= */
 
-/* Semua ukuran layar */
+/* Pengaturan dasar */
 html,
 body {
   width: 100%;
   min-width: 0;
+  margin: 0;
+}
+
+#app {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100dvh;
 }
 
 main {
-  min-width: 0;
   width: 100%;
+  min-width: 0;
 }
 
-.card,
-.hero,
-.sheet {
-  max-width: 100%;
+.grid {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
 }
 
-img {
+.card {
+  width: 100%;
+  min-width: 0;
+}
+
+.pic {
+  width: 100%;
   max-width: 100%;
+  display: block;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
 }
 
 /* HP */
-@media (max-width: 600px) {
+@media screen and (max-width: 600px) {
 
   #app {
     width: 100%;
@@ -597,7 +615,7 @@ img {
   }
 
   main {
-    padding: 16px 14px 24px;
+    padding: 16px 12px 24px;
   }
 
   .grid {
@@ -607,7 +625,6 @@ img {
 
   .card {
     padding: 8px;
-    border-radius: 15px;
   }
 
   .pic {
@@ -615,25 +632,24 @@ img {
     aspect-ratio: 4 / 3;
   }
 
-  nav button span {
-  font-size: 30px;
-  line-height: 1.2;
-}
-
-nav button {
-  font-size: 12px;
-  min-height: 68px;
-  padding: 5px 0;
-}
+  nav {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
 
   nav button {
+    min-width: 0;
     font-size: 11px;
+    min-height: 68px;
   }
 
+  nav button span {
+    font-size: 30px;
+    line-height: 1.2;
+  }
 }
 
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
+/* TABLET */
+@media screen and (min-width: 601px) and (max-width: 900px) {
 
   #app {
     width: 100%;
@@ -641,316 +657,25 @@ nav button {
   }
 
   main {
-    width: 100%;
     padding: 22px 24px;
   }
 
   .grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
   }
-
 }
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
+
+/* LAPTOP */
+@media screen and (min-width: 901px) {
 
   #app {
     width: 100%;
     max-width: 100%;
-  }
-
-  main {
-    width: 100%;
-    padding: 22px 24px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-}
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
-
-  #app {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main {
-    width: 100%;
-    padding: 22px 24px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-}
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
-
-  #app {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main {
-    width: 100%;
-    padding: 22px 24px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-}
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
-
-  #app {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main {
-    width: 100%;
-    padding: 22px 24px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-}
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
-
-  #app {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main {
-    width: 100%;
-    padding: 22px 24px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-}
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
-
-  #app {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main {
-    width: 100%;
-    padding: 22px 24px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-}
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
-
-  #app {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main {
-    width: 100%;
-    padding: 22px 24px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-}
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
-
-  #app {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main {
-    width: 100%;
-    padding: 22px 24px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-}
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
-
-  #app {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main {
-    width: 100%;
-    padding: 22px 24px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-}
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
-
-  #app {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main {
-    width: 100%;
-    padding: 22px 24px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-}
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
-
-  #app {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main {
-    width: 100%;
-    padding: 22px 24px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-}
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
-
-  #app {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main {
-    width: 100%;
-    padding: 22px 24px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-}
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
-
-  #app {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main {
-    width: 100%;
-    padding: 22px 24px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-}
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
-
-  #app {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main {
-    width: 100%;
-    padding: 22px 24px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-}
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
-
-  #app {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main {
-    width: 100%;
-    padding: 22px 24px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-}
-/* Tablet */
-@media (min-width: 601px) and (max-width: 900px) {
-
-  #app {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main {
-    width: 100%;
-    padding: 22px 24px;
-  }
-
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-}
-/* Laptop */
-@media (min-width: 901px) {
-
-  #app {
-    width: 100%;
-    max-width: 100%;
-    min-height: 100dvh;
-    height: 100dvh;
     margin: 0;
   }
 
   main {
-    width: 100%;
     padding: 28px 32px;
   }
 
@@ -958,5 +683,4 @@ nav button {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 16px;
   }
-
 }
